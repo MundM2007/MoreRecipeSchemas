@@ -1,0 +1,30 @@
+{
+    "keys": [
+        {
+            "name": "table",
+            "type": "string",
+            "role": "output"
+        },
+        {
+            "name": "weight",
+            "type": "int",
+            "role": "other"
+        },
+        {
+            "name": "input",
+            "type": "block",
+            "role": "input"
+        },
+        {
+            "name": "drops",
+            "type": "codec<com.hollingsworth.arsnouveau.api.registry.AlakarkinosConversionRegistry$LootDrops>",
+            "role": "output",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "drops"
+            ]
+        }
+
+    ]
+}

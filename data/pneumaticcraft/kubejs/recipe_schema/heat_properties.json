@@ -1,0 +1,70 @@
+{
+    "keys": [
+        {
+            "name": "block",
+            "type": "block",
+            "role": "input"
+        },
+        {
+            "name": "transforms",
+            "type": "pneumaticcraft:heat_transformations",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "transforms"
+            ]
+        },
+        {
+            "name": "heatCapacity",
+            "type": "int<0,max>",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "heatCapacity"
+            ]
+        },
+        {
+            "name": "temperature",
+            "type": "int<0,max>",
+            "role": "other",
+            "optional": 273,
+            "excluded": true,
+            "function_names": [
+                "temperature"
+            ]
+        },
+        {
+            "name": "thermalResistance",
+            "type": "double",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "thermalResistance"
+            ]
+        },
+        {
+            "name": "predicates",
+            "type": "codec<me.desht.pneumaticcraft.common.recipes.other.HeatPropertiesRecipeImpl$Serializer#PREDICATES_CODEC>",
+            "role": "other",
+            "optional": {},
+            "excluded": true,
+            "function_names": [
+                "predicates"
+            ]
+        },
+        {
+            "name": "description",
+            "type": "string",
+            "role": "other",
+            "optional": "",
+            "excluded": true,
+            "function_names": [
+                "description"
+            ],
+            "allow_empty": true
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": "non_empty_ingredient[]",
+            "role": "input"
+        },
+        {
+            "name": "data_components",
+            "type": "codec<net.minecraft.core.component.DataComponentType>[]",
+            "role": "other"
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other"
+        },
+        {
+            "name": "experience_cost",
+            "type": "bibliocraft:experience_cost",
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "experienceCost"
+            ]
+        }
+    ]
+}

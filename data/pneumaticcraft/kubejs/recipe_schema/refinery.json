@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "outputs",
+            "type": "fluid_stack[]",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "flat_sized_fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "temperature",
+            "type": "codec<me.desht.pneumaticcraft.api.crafting.TemperatureRange>",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "temperature"
+            ]
+        }
+    ]
+}

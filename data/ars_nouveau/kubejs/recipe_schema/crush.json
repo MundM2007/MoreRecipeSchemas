@@ -1,0 +1,28 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "codec<com.hollingsworth.arsnouveau.common.crafting.recipes.CrushRecipe$CrushOutput>[]",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "skip_block_place",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "skipBlockPlace": {
+            "set": {
+                "skip_block_place": true
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "keys": [
+        {
+            "name": "structure",
+            "type": "codec<com.github.jarva.arsadditions.common.util.codec.ResourceOrTag#STRUCTURE_CODEC>",
+            "role": "output"
+        },
+        {
+            "name": "augments",
+            "type": "codec<com.github.jarva.arsadditions.common.util.codec.ResourceOrTag#ITEM_CODEC>[]",
+            "role": "input"
+        },
+        {
+            "name": "id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "radius",
+            "type": "int",
+            "role": "other",
+            "optional": 50,
+            "excluded": true,
+            "function_names": [
+                "radius",
+                "searchRadius"
+            ]
+        },
+        {
+            "name": "skip_known_structures",
+            "type": "boolean",
+            "role": "other",
+            "optional": true,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "locateKnownStructures": {
+            "set": {
+                "skip_known_structures": false
+            }
+        }
+    }
+}

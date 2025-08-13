@@ -1,0 +1,89 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient1",
+            "type": "ingredient",
+            "role": "input",
+            "allow_empty": true
+        },
+        {
+            "name": "count1",
+            "type": "int",
+            "role": "other",
+            "optional": 1,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "count1"
+            ]
+        },
+        {
+            "name": "ingredient2",
+            "type": "ingredient",
+            "role": "input",
+            "allow_empty": true
+        },
+        {
+            "name": "count2",
+            "type": "int",
+            "role": "other",
+            "optional": 1,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "count2"
+            ]
+        },
+        {
+            "name": "ingredient3",
+            "type": "ingredient",
+            "role": "input",
+            "allow_empty": true
+        },
+        {
+            "name": "count3",
+            "type": "int",
+            "role": "other",
+            "optional": 1,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "count3"
+            ]
+        },
+        {
+            "name": "id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "cost",
+            "type": "int",
+            "role": "other",
+            "optional": 55,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "cost",
+                "xpCost"
+            ]
+        },
+        {
+            "name": "processTime",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "processTime",
+                "time"
+            ]
+        }
+    ]
+}

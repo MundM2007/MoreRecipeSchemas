@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "input",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "max_sockets",
+            "type": "int<0,16>",
+            "role": "other"
+        }
+    ]
+}

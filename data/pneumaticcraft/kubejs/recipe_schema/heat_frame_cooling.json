@@ -1,0 +1,44 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "either<non_empty_ingredient,{fluid:fluid_ingredient}>",
+            "role": "input"
+        },
+        {
+            "name": "temperature",
+            "type": "int<0,max>",
+            "role": "other",
+            "optional": 273,
+            "always_write": true,
+            "function_names": [
+                "temperature"
+            ]
+        },
+        {
+            "name": "bonusMultiplier",
+            "type": "float<0.0,max>",
+            "role": "other",
+            "optional": 0.0,
+            "excluded": true,
+            "function_names": [
+                "bonusMultiplier"
+            ]
+        },
+        {
+            "name": "bonusLimit",
+            "type": "float<0.0,max>",
+            "role": "other",
+            "optional": 0.0,
+            "excluded": true,
+            "function_names": [
+                "bonusLimit"
+            ]
+        }
+    ]
+}

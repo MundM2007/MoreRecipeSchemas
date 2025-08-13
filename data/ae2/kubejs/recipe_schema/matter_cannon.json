@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "weight",
+            "type": "int",
+            "role": "other"
+        },
+        {
+            "name": "ammo",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        }
+    ]
+}

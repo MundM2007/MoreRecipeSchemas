@@ -1,0 +1,31 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "cost_mB",
+            "type": "int",
+            "role": "other",
+            "optional": 1000,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "mBCost",
+                "cost"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+{
+    "bibliocraft:experience_cost": "{type:string,data_component:string,normal_cost:float,treasure_cost:float}"
+}

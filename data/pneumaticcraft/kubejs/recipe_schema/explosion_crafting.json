@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": "item_stack[]",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "flat_sized_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "loss_rate",
+            "type": "int<0,99>",
+            "role": "other",
+            "optional": 50,
+            "always_write": true,
+            "function_names": [
+                "lossRate"
+            ]
+        }
+    ]
+}

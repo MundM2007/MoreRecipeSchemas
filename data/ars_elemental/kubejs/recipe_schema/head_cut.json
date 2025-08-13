@@ -1,0 +1,19 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "drop_chance",
+            "type": "int<1,100>",
+            "role": "other"
+        },
+        {
+            "name": "mob",
+            "type": "id",
+            "role": "input"
+        }
+    ]
+}

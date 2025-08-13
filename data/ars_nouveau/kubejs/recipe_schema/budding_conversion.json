@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "block",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "block",
+            "role": "input"
+        }
+    ]
+}

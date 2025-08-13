@@ -1,0 +1,67 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "left",
+            "type": "block_state",
+            "role": "input"
+        },
+        {
+            "name": "right",
+            "type": "block_state",
+            "role": "input"
+        },
+        {
+            "name": "modifier",
+            "type": "block_state",
+            "role": "input",
+            "optional": true
+        },
+        {
+            "name": "speed",
+            "type": "float",
+            "role": "other",
+            "optional": 1.0,
+            "excluded": true,
+            "function_names": [
+                "speed"
+            ]
+        },
+        {
+            "name": "consumeLeft",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        },
+        {
+            "name": "consumeRight",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "comsumeLeft": {
+            "set": {
+                "consumeLeft": true
+            }
+        },
+        "consumeRight": {
+            "set": {
+                "consumeRight": true
+            }
+        },
+        "consumeBoth": {
+            "set": {
+                "consumeLeft": true,
+                "consumeRight": true
+            }
+        }
+    }
+}

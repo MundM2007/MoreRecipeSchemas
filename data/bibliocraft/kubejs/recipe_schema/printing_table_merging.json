@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "component_mergers",
+            "type": "map<codec<net.minecraft.core.component.DataComponentType>,map<string,enum<com.github.minecraftschurlimods.bibliocraft.content.printingtable.PrintingTableMergingRecipe$MergeMethod>>>",
+            "role": "other"
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other"
+        }
+    ]
+}

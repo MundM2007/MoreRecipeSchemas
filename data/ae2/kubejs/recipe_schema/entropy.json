@@ -1,0 +1,36 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "ae2:entropy_output",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ae2:entropy_input",
+            "role": "input"
+        },
+        {
+            "name": "mode",
+            "type": "string",
+            "role": "other",
+            "optional": "heat",
+            "always_write": true,
+            "function_names": [
+                "mode"
+            ]
+        }
+    ],
+    "functions": {
+        "cool": {
+            "set": {
+                "mode": "cool"
+            }
+        },
+        "heat": {
+            "set": {
+                "mode": "heat"
+            }
+        }
+    }
+}

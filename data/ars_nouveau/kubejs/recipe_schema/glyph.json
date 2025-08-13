@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "inputs",
+            "type": "ingredient[]",
+            "role": "input"
+        },
+        {
+            "name": "exp",
+            "type": "int",
+            "role": "other",
+            "optional": 27,
+            "always_write": true,
+            "function_names": [
+                "exp"
+            ]
+        }
+    ]
+}

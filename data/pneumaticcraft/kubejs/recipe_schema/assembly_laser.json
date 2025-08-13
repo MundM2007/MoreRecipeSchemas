@@ -1,0 +1,22 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "flat_sized_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "program",
+            "type": "string",
+            "role": "other",
+            "excluded": true,
+            "optional": "laser",
+            "always_write": true
+        }
+    ]
+}

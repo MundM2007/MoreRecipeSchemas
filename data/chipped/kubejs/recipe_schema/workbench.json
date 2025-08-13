@@ -1,0 +1,9 @@
+{
+    "keys": [
+        {
+            "name": "ingredients",
+            "type": "ingredient[]",
+            "role": "input"
+        }
+    ]
+}

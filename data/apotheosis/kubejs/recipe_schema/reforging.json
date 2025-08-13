@@ -1,0 +1,29 @@
+{
+    "keys": [
+        {
+            "name": "rarity",
+            "type": "string",
+            "role": "other"
+        },
+        {
+            "name": "material_cost",
+            "type": "int<1,99>",
+            "role": "other"
+        },
+        {
+            "name": "sigil_cost",
+            "type": "int<0,99>",
+            "role": "other"
+        },
+        {
+            "name": "level_cost",
+            "type": "int<0,65536>",
+            "role": "other"
+        },
+        {
+            "name": "tables",
+            "type": "either<block,block[]>",
+            "role": "other"
+        }
+    ]
+}

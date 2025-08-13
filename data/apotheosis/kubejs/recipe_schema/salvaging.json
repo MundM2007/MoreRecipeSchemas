@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "input",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "outputs",
+            "type": "codec<dev.shadowsoffire.apotheosis.affix.salvaging.SalvagingRecipe$OutputData>[]",
+            "role": "output"
+        }
+    ]
+}

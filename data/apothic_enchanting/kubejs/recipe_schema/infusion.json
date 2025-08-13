@@ -1,0 +1,29 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "requirements",
+            "type": "codec<dev.shadowsoffire.apothic_enchanting.table.EnchantingStatRegistry$Stats#CODEC>",
+            "role": "other"
+        },
+        {
+            "name": "max_requirements",
+            "type": "codec<dev.shadowsoffire.apothic_enchanting.table.EnchantingStatRegistry$Stats#CODEC>",
+            "role": "other",
+            "optional": {},
+            "excluded": true,
+            "function_names": [
+                "maxRequirements"
+            ]
+        }
+    ]
+}

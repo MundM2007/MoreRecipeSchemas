@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "upgraded_block",
+            "type": "block",
+            "role": "output"
+        },
+        {
+            "name": "upgrade_item",
+            "type": "registry_element<minecraft:item>",
+            "role": "input"
+        }
+    ]
+}

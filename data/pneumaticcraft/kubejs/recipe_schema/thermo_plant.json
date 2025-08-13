@@ -1,0 +1,68 @@
+{
+    "keys": [
+        {
+            "name": "outputs",
+            "type": "pneumaticcraft:thermo_plant_outputs",
+            "role": "output"
+        },
+        {
+            "name": "inputs",
+            "type": "pneumaticcraft:thermo_plant_inputs",
+            "role": "input"
+        },
+        {
+            "name": "temperature",
+            "type": "codec<me.desht.pneumaticcraft.api.crafting.TemperatureRange>",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "temperature"
+            ]
+        },
+        {
+            "name": "pressure",
+            "type": "float<-1.0,10.0>",
+            "role": "other",
+            "optional": 0.0,
+            "excluded": true,
+            "function_names": [
+                "pressure"
+            ]
+        },
+        {
+            "name": "speed",
+            "type": "float<0.0,max>",
+            "role": "other",
+            "optional": 1.0,
+            "excluded": true,
+            "function_names": [
+                "speed"
+            ]
+        },
+        {
+            "name": "air_use_multiplier",
+            "type": "float<0.0,max>",
+            "role": "other",
+            "optional": 1.0,
+            "excluded": true,
+            "function_names": [
+                "airUseMultiplier"
+            ]
+        },
+        {
+            "name": "exothermic",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "exothermic": {
+            "set": {
+                "exothermic": true
+            }
+        }
+    }
+}

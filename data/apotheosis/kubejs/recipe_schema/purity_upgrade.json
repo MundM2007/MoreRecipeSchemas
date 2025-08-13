@@ -1,0 +1,19 @@
+{
+    "keys": [
+        {
+            "name": "purity",
+            "type": "enum<dev.shadowsoffire.apotheosis.socket.gem.Purity>",
+            "role": "other"
+        },
+        {
+            "name": "left",
+            "type": "flat_sized_ingredient[]",
+            "role": "input"
+        },
+        {
+            "name": "right",
+            "type": "flat_sized_ingredient[]",
+            "role": "input"
+        }
+    ]
+}

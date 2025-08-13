@@ -1,0 +1,4 @@
+{
+    "ae2:entropy_output": "{block?: {id: block}, fluid?: fluid_stack, drops?: item_stack[]}",
+    "ae2:entropy_input": "{block?: {id: block}, fluid?: fluid_stack}"
+}

@@ -1,0 +1,5 @@
+{
+    "pneumaticcraft:heat_transformations": "{hot?: block, cold?: block, hot_flowing?: block, cold_flowing?: block}",
+    "pneumaticcraft:thermo_plant_outputs": "{item_output?: item_stack, fluid_output?: fluid_stack}",
+    "pneumaticcraft:thermo_plant_inputs": "{item?: ingredient, fluid?: flat_sized_fluid_ingredient}"
+}

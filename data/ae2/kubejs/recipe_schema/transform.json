@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": "non_empty_ingredient[]",
+            "role": "input"
+        },
+        {
+            "name": "circumstance",
+            "type": "codec<appeng.recipes.transform.TransformCircumstance>",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "circumstance"
+            ]
+        }
+    ]
+}

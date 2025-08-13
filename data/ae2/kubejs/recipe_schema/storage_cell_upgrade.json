@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "result_cell",
+            "type": "registry_element<minecraft:item>",
+            "role": "output"
+        },
+        {
+            "name": "result_component",
+            "type": "registry_element<minecraft:item>",
+            "role": "output"
+        },
+        {
+            "name": "input_cell",
+            "type": "registry_element<minecraft:item>",
+            "role": "input"
+        },
+        {
+            "name": "input_component",
+            "type": "registry_element<minecraft:item>",
+            "role": "input"
+        }
+    ]
+}

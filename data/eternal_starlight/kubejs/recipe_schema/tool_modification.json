@@ -1,0 +1,30 @@
+{
+    "keys": [
+        {
+            "name": "input",
+            "type": "registry_element<minecraft:item>",
+            "role": "input"
+        },
+        {
+            "name": "tool",
+            "type": "registry_element<minecraft:item>",
+            "role": "input"
+        },
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output",
+            "allow_empty": true
+        },
+        {
+            "name": "category",
+            "type": "crafting_book_category",
+            "role": "other",
+            "optional": "misc",
+            "always_write": true,
+            "function_names": [
+                "category"
+            ]
+        }
+    ]
+}

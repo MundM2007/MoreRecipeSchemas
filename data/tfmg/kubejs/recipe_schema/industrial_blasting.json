@@ -1,0 +1,59 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": "either<codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>,fluid_stack>[]",
+            "role": "output"
+
+        },
+        {
+            "name": "ingredients",
+            "type": "either<codec<com.simibubi.create.foundation.fluid.FluidIngredient>,ingredient>[]",
+            "role": "input"
+        },
+        {
+            "name": "hot_air_usage",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "excluded": true,
+            "function_names": [
+                "hotAirUsage",
+                "air"
+            ]
+        },
+        {
+            "name": "processing_time",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "excluded": true,
+            "function_names": [
+                "time",
+                "processingTime"
+            ]
+        },
+        {
+            "name": "heat_requirement",
+            "type": "codec<com.simibubi.create.content.processing.recipe.HeatCondition>",
+            "role": "other",
+            "optional": "none",
+            "excluded": true,
+            "function_names": [
+                "heatRequirement"
+            ]
+        }
+    ],
+    "functions": {
+        "heated": {
+            "set": {
+                "heat_requirement": "heated"
+            }
+        },
+        "superheated": {
+            "set": {
+                "heat_requirement": "superheated"
+            }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "base_fluid",
+            "type": "flat_sized_fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "additive_fluid",
+            "type": "codec<net.neoforged.neoforge.fluids.crafting.FluidIngredient#CODEC_NON_EMPTY>",
+            "role": "input"
+        },
+        {
+            "name": "consumes_additive",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "base_fluid", "additive_fluid"]
+        }
+    ],
+    "functions": {
+        "consumeAdditive": {
+            "set": {
+                "consumes_additive": true
+            }
+        }
+    }
+}

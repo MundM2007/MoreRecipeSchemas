@@ -1,0 +1,72 @@
+{
+    "keys": [
+                {
+            "name": "results",
+            "type": "codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>[]",
+            "role": "output"
+
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "mesh",
+            "type": "item_stack",
+            "role": "other"
+        },
+        {
+            "name": "processing_time",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "excluded": true,
+            "function_names": [
+                "time",
+                "processingTime"
+            ]
+        },
+        {
+            "name": "advancedSifter",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        },
+        {
+            "name": "waterlogged",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        },
+        {
+            "name": "requirements",
+            "type": "codec<com.oierbravo.mechanicals.foundation.recipe.IRecipeRequirement>[]",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "functionNames": [
+                "requirements"
+            ]
+        }
+    ],
+    "functions": {
+        "advancedSifter": {
+            "set": {
+                "advancedSifter": true
+            }
+        },
+        "advanced": {
+            "set": {
+                "advancedSifter": true
+            }
+        },
+        "waterlogged": {
+            "set": {
+                "waterlogged": true
+            }
+        }
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "keys": [
+        {
+            "name": "output_item",
+            "type": "either<ingredient,item_stack>",
+            "role": "output"
+        },
+        {
+            "name": "output_weather",
+            "type": "codec<org.cyclops.evilcraft.core.weather.WeatherType>",
+            "role": "output"
+        },
+        {
+            "name": "input_item",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "input_weather",
+            "type": "codec<org.cyclops.evilcraft.core.weather.WeatherType>",
+            "role": "input"
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "excluded": true,
+            "function_names": [
+                "duration",
+                "time",
+                "ticks"
+            ]
+        },
+        {
+            "name": "cooldown_time",
+            "type": "int",
+            "role": "other",
+            "optional": 24000,
+            "excluded": true,
+            "function_names": [
+                "cooldownTime",
+                "cooldownDuration",
+                "cooldown",
+                "cooldownTicks"
+            ]
+        },
+        {
+            "name": "processing_speed",
+            "type": "float",
+            "role": "other",
+            "optional": 1.0,
+            "excluded": true,
+            "function_names": [
+                "processingSpeed",
+                "speed"
+            ]
+        }
+    ]
+}

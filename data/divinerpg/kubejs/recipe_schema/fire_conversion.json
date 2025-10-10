@@ -1,0 +1,57 @@
+{
+    "keys": [
+        {
+            "name": "input_item",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "input_state",
+            "type": "codec<net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest>",
+            "role": "input"
+        },
+        {
+            "name": "output_item",
+            "type": "item_stack",
+            "role": "output",
+            "optional": null,
+            "excluded": true,
+            "allow_empty": true,
+            "function_names": [
+                "outputItem"
+            ]
+        },
+        {
+            "name": "output_state",
+            "type": "codec<net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider>",
+            "role": "output",
+            "optional": null,
+            "excluded": true,
+            "allow_empty": true,
+            "function_names": [
+                "outputState"
+            ]
+        },
+        {
+            "name": "advancement",
+            "type": "id",
+            "role": "other",
+            "optional": "",
+            "excluded": true,
+            "function_names": [
+                "advancement"
+            ]
+        },
+        {
+            "name": "advancement_criteria",
+            "type": "string",
+            "role": "other",
+            "optional": "",
+            "excluded": true,
+            "allow_empty": true,
+            "function_names": [
+                "advancementCriteria"
+            ]
+        }
+    ]
+}

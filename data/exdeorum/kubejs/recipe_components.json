@@ -1,0 +1,3 @@
+{
+    "exdeorum:weighted_block_states": "{value: block, weight: int}"
+}

@@ -1,0 +1,4 @@
+{
+    "create_mechanical_extruder:block_ingredients": "{first:codec<net.minecraft.advancements.critereon.BlockPredicate>,second:codec<net.minecraft.advancements.critereon.BlockPredicate>}",
+    "create_mechanical_extruder:comsume_block_ingredients": "{first:boolean,second:boolean}"
+}

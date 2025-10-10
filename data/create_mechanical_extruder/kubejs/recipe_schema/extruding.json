@@ -1,0 +1,83 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>",
+            "role": "output"
+        },
+        {
+            "name": "blockIngredients",
+            "type": "create_mechanical_extruder:block_ingredients",
+            "role": "input"
+        },
+        {
+            "name": "catalyst",
+            "type": "codec<net.minecraft.advancements.critereon.BlockPredicate>",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "functionNames": [
+                "catalyst"
+            ]
+        },
+        {
+            "name": "requirements",
+            "type": "codec<com.oierbravo.mechanicals.foundation.recipe.IRecipeRequirement>[]",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "functionNames": [
+                "requirements"
+            ]
+        },
+        {
+            "name": "consumeBlocks",
+            "type": "create_mechanical_extruder:comsume_block_ingredients",
+            "role": "other",
+            "optional": {"first": false, "second": false},
+            "excluded": true,
+            "functionNames": [
+                "consumeBlocks"
+            ]
+        },
+        {
+            "name": "requiredBonks",
+            "type": "int",
+            "role": "other",
+            "optional": 1,
+            "excluded": true,
+            "functionNames": [
+                "requiredBonks"
+            ]
+        },
+        {
+            "name": "advanced",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "advanced": {
+            "set": {
+                "advanced": true
+            }
+        },
+        "consumeFirst": {
+            "set": {
+                "consumeBlocks": {"first": true, "second": false}
+            }
+        },
+        "consumeSecond": {
+            "set": {
+                "consumeBlocks": {"first": false, "second": true}
+            }
+        },
+        "consumeBoth": {
+            "set": {
+                "consumeBlocks": {"first": true, "second": true}
+            }
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output",
+            "allow_empty": true
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "duration_ticks",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "durationTicks",
+                "duration",
+                "time",
+                "ticks"
+            ],
+            "excluded": true
+        },
+        {
+            "name": "fire_below",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "always_write": true,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "requireFireBelow": {
+            "set": {
+                "fire_below": true
+            }
+        },
+        "requireFire": {
+            "set": {
+                "fire_below": true
+            }
+        }
+    }
+}

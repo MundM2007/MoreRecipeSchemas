@@ -1,0 +1,45 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "strict_item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "ingredients",
+            "type": "non_empty_ingredient[]",
+            "role": "input"
+        },
+        {
+            "name": "power_cost",
+            "type": "int",
+            "role": "other",
+            "optional": 400000,
+            "always_write": true,
+            "functions": [
+                "powerCost",
+                "power"
+            ]
+        },
+        {
+            "name": "power_rate",
+            "type": "int",
+            "role": "other",
+            "optional": 500,
+            "functions": [
+                "powerRate",
+                "rate"
+            ]
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "input", "ingredients"]
+        }
+    ]
+}

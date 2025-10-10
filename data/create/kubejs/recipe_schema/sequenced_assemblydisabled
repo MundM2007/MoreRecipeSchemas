@@ -1,0 +1,33 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": "codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>[]",
+            "role": "output"
+        },
+        {
+            "name": "transitional_item",
+            "type": "codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>",
+            "role": "other"
+        },
+        {
+            "name": "ingredient",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "sequence",
+            "type": "codec<com.simibubi.create.content.processing.sequenced.SequencedRecipe>[]",
+            "role": "other"
+        },
+        {
+            "name": "loops",
+            "type": "int<1,max>",
+            "role": "other",
+            "optional": 5,
+            "function_names": [
+                "loops"
+            ]
+        }
+    ]
+}

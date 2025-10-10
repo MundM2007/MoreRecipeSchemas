@@ -1,0 +1,94 @@
+{
+    "keys": [
+        {
+            "name": "icon",
+            "type": "item_stack",
+            "role": "other"
+        },
+        {
+            "name": "placement",
+            "type": "codec<net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement>",
+            "role": "other"
+        },
+        {
+            "name": "name",
+            "type": "component<net.minecraft.network.chat.ComponentSerialization#FLAT_CODEC>",
+            "role": "other"
+        },
+        {
+            "name": "priority",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "priority"
+            ]
+        },
+        {
+            "name": "finite",
+            "type": "codec<com.tom.createores.util.ThreeState>",
+            "role": "other",
+            "optional": "default",
+            "always_write": true,
+            "excluded": true
+        },
+        {
+            "name": "amountMultiplierMin",
+            "type": "float",
+            "role": "other",
+            "optional": 10.0,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "amountMultiplierMin"
+            ]
+        },
+        {
+            "name": "amountMultiplierMax",
+            "type": "float",
+            "role": "other",
+            "optional": 30.0,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "amountMultiplierMax"
+            ]
+        },
+        {
+            "name": "biomeWhitelist",
+            "type": "biome_tag",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "biomeWhitelist",
+                "whitelist"
+            ]
+        },
+        {
+            "name": "biomeBlacklist",
+            "type": "biome_tag",
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "function_names": [
+                "biomeBlacklist",
+                "blacklist"
+            ]
+        }
+    ],
+    "functions": {
+        "alwaysFinite": {
+            "set": {
+                "finite": "always"
+            }
+        },
+        "neverFinite": {
+            "set": {
+                "finite": "never"
+            }
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": "either<codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>,fluid_stack>[]",
+            "role": "output",
+            "allow_empty": true
+
+        },
+        {
+            "name": "ingredients",
+            "type": "either<codec<com.simibubi.create.foundation.fluid.FluidIngredient>,ingredient>[]",
+            "role": "input"
+        },
+        {
+            "name": "burn_time",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "burnTime"
+            ]
+        },
+        {
+            "name": "superheated",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "superheated": {
+            "set": {
+                "superheated": true
+            }
+        }
+    }
+}

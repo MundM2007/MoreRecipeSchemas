@@ -1,0 +1,46 @@
+{
+	"factory": "kubejs:shaped",
+	"keys": [
+		{
+			"name": "result",
+			"type": "strict_item_stack",
+            "role": "output"
+		},
+		{
+			"name": "pattern",
+			"type": "string_grid",
+            "role": "other"
+		},
+		{
+			"name": "key",
+			"role": "input",
+			"type": "pattern<ingredient>"
+		},
+		{
+			"name": "group",
+			"type": "string",
+            "role": "other",
+			"optional": "",
+            "excluded": true,
+			"allow_empty": true,
+            "function_names": [
+                "group"
+            ]
+		},
+		{
+			"name": "accept_mirrored",
+			"type": "boolean",
+            "role": "other",
+			"optional": true,
+            "excluded": true,
+			"always_write": true
+		}
+	],
+	"functions": {
+		"noMirror": {
+			"set": {
+				"accept_mirrored": false
+			}
+		}
+	}
+}

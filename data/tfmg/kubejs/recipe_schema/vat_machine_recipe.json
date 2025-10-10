@@ -1,0 +1,90 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": "either<codec<com.simibubi.create.content.processing.recipe.ProcessingOutput>,fluid_stack>[]",
+            "role": "output"
+
+        },
+        {
+            "name": "ingredients",
+            "type": "either<codec<com.simibubi.create.foundation.fluid.FluidIngredient>,ingredient>[]",
+            "role": "input"
+        },
+        {
+            "name": "min_size",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "excluded": true,
+            "function_names": [
+                "minSize"
+            ]
+        },
+        {
+            "name": "heat_level",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "excluded": true,
+            "function_names": [
+                "heatLevel"
+            ]
+        },
+        {
+            "name": "machines",
+            "type": "string[]",
+            "role": "other",
+            "optional": [],
+            "excluded": true,
+            "allow_empty": true,
+            "function_names": [
+                "machines"
+            ]
+        },
+        {
+            "name": "allowed_vat_types",
+            "type": "string[]",
+            "role": "other",
+            "optional": ["tfmg:steel_vat", "tfmg:cast_iron_vat", "tfmg:firebrick_lined_vat"],
+            "excluded": true,
+            "allow_empty": true,
+            "function_names": [
+                "machines"
+            ]
+        },
+        {
+            "name": "processing_time",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "excluded": true,
+            "function_names": [
+                "time",
+                "processingTime"
+            ]
+        },
+        {
+            "name": "heat_requirement",
+            "type": "codec<com.simibubi.create.content.processing.recipe.HeatCondition>",
+            "role": "other",
+            "optional": "none",
+            "excluded": true,
+            "function_names": [
+                "heatRequirement"
+            ]
+        }
+    ],
+    "functions": {
+        "heated": {
+            "set": {
+                "heat_requirement": "heated"
+            }
+        },
+        "superheated": {
+            "set": {
+                "heat_requirement": "superheated"
+            }
+        }
+    }
+}

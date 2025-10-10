@@ -1,0 +1,51 @@
+{
+    "keys": [
+        {
+            "name": "result_fluid",
+            "type": "registry_element<minecraft:fluid>",
+            "role": "output"
+        },
+        {
+            "name": "result_color",
+            "type": "int",
+            "role": "output"
+        },
+        {
+            "name": "base_fluid",
+            "type": "fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "catalyst",
+            "type": "codec<thedarkcolour.exdeorum.recipe.BlockPredicate>",
+            "role": "input"
+        },
+        {
+            "name": "byproducts",
+            "type": "exdeorum:weighted_block_states[]",
+            "role": "output",
+            "optional": [],
+            "allow_empty": true,
+            "functions": [
+                "byproducts"
+            ]
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other",
+            "optional": 1200,
+            "always_write": true,
+            "functions": [
+                "duration",
+                "time",
+                "ticks"
+            ]
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result_fluid", "result_color", "base_fluid", "catalyst"]
+        }
+    ]
+}

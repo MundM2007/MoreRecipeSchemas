@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "codec<net.permutated.exmachinis.util.IngredientStack>",
+            "role": "input"
+        }
+    ]
+}

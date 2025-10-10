@@ -1,0 +1,47 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "result_amount",
+            "type": "codec<net.minecraft.world.level.storage.loot.providers.number.NumberProviders>",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "non_empty_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "mesh",
+            "type": "non_empty_ingredient",
+            "role": "other"
+        },
+        {
+            "name": "by_hand_only",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "result_amount", "ingredient", "mesh"]
+        }
+    ],
+    "functions": {
+        "byHandOnly": {
+            "set": {
+                "by_hand_only": true
+            }
+        },
+        "manualOnly": {
+            "set": {
+                "by_hand_only": false
+            }
+        }
+    }
+}

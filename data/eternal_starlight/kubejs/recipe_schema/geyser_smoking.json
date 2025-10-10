@@ -1,0 +1,26 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output",
+            "allow_empty": true
+        },
+        {
+            "name": "input",
+            "type": "registry_element<minecraft:item>",
+            "role": "input"
+        },
+        {
+            "name": "input_count",
+            "type": "int",
+            "role": "input",
+            "optional": 1,
+            "always_write": true,
+            "excluded": true,
+            "function_names": [
+                "inputCount"
+            ]
+        }
+    ]
+}

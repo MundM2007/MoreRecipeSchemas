@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "fluid_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "bigreactors:item_recipe_ingredient",
+            "role": "input"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "keys": [
+        {
+            "name": "fluid",
+            "type": "id",
+            "role": "output"
+        },
+        {
+            "name": "amount",
+            "type": "int",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        }
+    ]
+}

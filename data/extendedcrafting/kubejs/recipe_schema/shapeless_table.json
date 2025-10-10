@@ -1,0 +1,50 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "strict_item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": "non_empty_ingredient[]",
+            "role": "other"
+        },
+        {
+            "name": "tier",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "functions": [
+                "tier"
+            ]
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "ingredients"]
+        }
+    ],
+    "functions": {
+        "basicTableRequired": {
+            "set": {
+                "tier": 1
+            }
+        },
+        "advancedTableRequired": {
+            "set": {
+                "tier": 2
+            }
+        },
+        "eliteTableRequired": {
+            "set": {
+                "tier": 3
+            }
+        },
+        "ultimateTableRequired": {
+            "set": {
+                "tier": 4
+            }
+        }
+    }
+}

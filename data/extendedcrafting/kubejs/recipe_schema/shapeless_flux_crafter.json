@@ -1,0 +1,40 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "strict_item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": "non_empty_ingredient[]",
+            "role": "other"
+        },
+        {
+            "name": "power_required",
+            "type": "int",
+            "role": "other",
+            "optional": 100000,
+            "always_write": true,
+            "functions": [
+                "power",
+                "powerRequired"
+            ]
+        },
+        {
+            "name": "power_rate",
+            "type": "int",
+            "role": "other",
+            "optional": 400,
+            "functions": [
+                "powerRate",
+                "rate"
+            ]
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "ingredients"]
+        }
+    ]
+}

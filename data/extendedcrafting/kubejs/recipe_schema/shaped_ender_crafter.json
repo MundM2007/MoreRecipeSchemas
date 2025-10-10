@@ -1,0 +1,34 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "strict_item_stack",
+            "role": "output"
+        },
+        {
+            "name": "pattern",
+            "type": "codec<com.blakebr0.cucumber.crafting.ShapedRecipePatternCodecs#PATTERN_CODEC>",
+            "role": "other"
+        },
+        {
+            "name": "key",
+            "type": "map<codec<com.blakebr0.cucumber.crafting.ShapedRecipePatternCodecs#SYMBOL_CODEC>,non_empty_ingredient>",
+            "role": "input"
+        },
+        {
+            "name": "crafting_time",
+            "type": "int",
+            "role": "other",
+            "optional": 60,
+            "functions": [
+                "craftingTime",
+                "time"
+            ]
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "pattern", "key"]
+        }
+    ]
+}

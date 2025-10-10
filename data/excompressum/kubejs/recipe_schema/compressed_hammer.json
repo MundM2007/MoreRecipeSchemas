@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "lootTable",
+            "type": "codec<net.minecraft.world.level.storage.loot.LootTable#DIRECT_CODEC>",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        }
+    ]
+}

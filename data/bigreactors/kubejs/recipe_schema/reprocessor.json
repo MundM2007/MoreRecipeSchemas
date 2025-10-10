@@ -1,0 +1,19 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "waste",
+            "type": "bigreactors:item_recipe_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "fluid",
+            "type": "fluid_stack",
+            "role": "input"
+        }
+    ]
+}

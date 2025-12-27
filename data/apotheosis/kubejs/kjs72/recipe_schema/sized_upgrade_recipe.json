@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "template",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "base",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "addition",
+            "type": "flat_sized_ingredient",
+            "role": "input"
+        }
+    ]
+}

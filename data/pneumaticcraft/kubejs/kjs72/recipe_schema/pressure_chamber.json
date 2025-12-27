@@ -1,0 +1,34 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": {
+                "type": "list",
+                "component": "item_stack"
+            },
+            "role": "output"
+        },
+        {
+            "name": "inputs",
+            "type": {
+                "type": "list",
+                "component": "flat_sized_ingredient"
+            },
+            "role": "input"
+        },
+        {
+            "name": "pressure",
+            "type": {
+                "type": "float",
+                "min": -1.0,
+                "max": 5.0
+            },
+            "role": "input",
+            "optional": 1.0,
+            "always_write": true,
+            "function_names": [
+                "pressure"
+            ]
+        }
+    ]
+}

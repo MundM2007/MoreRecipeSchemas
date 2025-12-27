@@ -1,0 +1,63 @@
+{
+    "keys": [
+        {
+            "name": "output_item",
+            "type": {
+                "type": "either",
+                "left": "item_stack",
+                "right": "ingredient"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input_item",
+            "type": "ingredient",
+            "role": "input",
+            "optional": null,
+            "function_names": [
+                "inputItem"
+            ]
+        },
+        {
+            "name": "input_fluid",
+            "type": "fluid_stack",
+            "role": "input",
+            "optional": null,
+            "function_names": [
+                "inputFluid"
+            ]
+        },
+        {
+            "name": "tier",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "function_names": [
+                "tier"
+            ]
+        },
+        {
+            "name": "xp",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "function_names": [
+                "xp",
+                "experience",
+                "experiencePoints"
+            ]
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "duration",
+                "time",
+                "ticks"
+            ]
+        }
+    ]
+}

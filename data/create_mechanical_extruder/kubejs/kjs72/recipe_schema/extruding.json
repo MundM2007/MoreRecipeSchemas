@@ -1,0 +1,118 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "create:processing_output",
+            "role": "output"
+        },
+        {
+            "name": "blockIngredients",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "first",
+                        "component": {
+                            "type": "kubejstweaks:codec",
+                            "class": "net.minecraft.advancements.critereon.BlockPredicate"
+                        }
+                    },
+                    {
+                        "name": "second",
+                        "component": {
+                            "type": "kubejstweaks:codec",
+                            "class": "net.minecraft.advancements.critereon.BlockPredicate"
+                        }
+                    }
+                ]
+            },
+            "role": "input"
+        },
+        {
+            "name": "catalyst",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.minecraft.advancements.critereon.BlockPredicate"
+            },
+            "role": "other",
+            "optional": null,
+            "functionNames": [
+                "catalyst"
+            ]
+        },
+        {
+            "name": "requirements",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "com.oierbravo.mechanicals.foundation.recipe.IRecipeRequirement"
+                }
+            },
+            "role": "other",
+            "optional": null,
+            "excluded": true,
+            "functionNames": [
+                "requirements"
+            ]
+        },
+        {
+            "name": "requiredBonks",
+            "type": "int",
+            "role": "other",
+            "optional": 1,
+            "functionNames": [
+                "requiredBonks"
+            ]
+        },
+        {
+            "name": "consumeBlocks",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "first",
+                        "component": "boolean"
+                    },
+                    {
+                        "name": "second",
+                        "component": "boolean"
+                    }
+                ]
+            },
+            "role": "other",
+            "optional": {"first": false, "second": false},
+            "functionNames": [
+                "consumeBlocks"
+            ]
+        },
+        {
+            "name": "advanced",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "functions": {
+        "advanced": {
+            "type": "set",
+            "key": "advanced",
+            "value": true
+        },
+        "consumeFirst": {
+            "type": "set",
+            "key": "consumeBlocks",
+            "value": {"first": true, "second": false}
+        },
+        "consumeSecond": {
+            "type": "set",
+            "key": "consumeBlocks",
+            "value": {"first": false, "second": true}
+        },
+        "consumeBoth": {
+            "type": "set",
+            "key": "consumeBlocks",
+            "value": {"first": true, "second": true}
+        }
+    }
+}

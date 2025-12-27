@@ -1,0 +1,56 @@
+{
+    "keys": [
+        {
+            "name": "input1",
+            "type": "flat_sized_fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "input2",
+            "type": "flat_sized_fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "pressure",
+            "type": {
+                "type": "float",
+                "min": -1.0,
+                "max": 5.0
+            },
+            "role": "output",
+            "optional": 1.0,
+            "always_write": true,
+            "function_names": [
+                "pressure"
+            ]
+        },
+        {
+            "name": "time",
+            "type": "int",
+            "role": "output",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "time"
+            ]
+        },
+        {
+            "name": "fluid_output",
+            "type": "fluid_stack",
+            "role": "output",
+            "optional": null,
+            "function_names": [
+                "fluidOutput"
+            ]
+        },
+        {
+            "name": "item_output",
+            "type": "item_stack",
+            "role": "output",
+            "optional": null,
+            "function_names": [
+                "itemOutput"
+            ]
+        }
+    ]
+}

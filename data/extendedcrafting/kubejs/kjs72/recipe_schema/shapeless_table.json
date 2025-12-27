@@ -1,0 +1,48 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "other"
+        },
+        {
+            "name": "tier",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "functions": [
+                "tier"
+            ]
+        }
+    ],
+    "functions": {
+        "basicTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 1
+        },
+        "advancedTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 2
+        },
+        "eliteTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 3
+        },
+        "ultimateTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 4
+        }
+    }
+}

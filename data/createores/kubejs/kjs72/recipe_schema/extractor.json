@@ -1,0 +1,36 @@
+{
+    "parent": "createores:base/excavating",
+    "keys": [
+        {
+            "name": "output",
+            "type": "fluid_stack",
+            "role": "output"
+        }
+    ],
+    "merge": {
+        "keys": true
+    },
+    "constructors": [
+        {
+            "keys": ["output", "veinId"]
+        },
+        {
+            "keys": ["output", "veinId", "drill"]
+        },
+        {
+            "keys": ["output", "veinId", "drill", "fluid"]
+        },
+        {
+            "keys": ["output", "veinId", "drill", "fluid"]
+        },
+        {
+            "keys": ["output", "veinId", "drill", "fluid", "stress"]
+        },
+        {
+            "keys": ["output", "veinId", "drill", "fluid", "stress", "ticks"]
+        },
+        {
+            "keys": ["output", "veinId", "drill", "fluid", "stress", "ticks", "priority"]
+        }
+    ]
+}

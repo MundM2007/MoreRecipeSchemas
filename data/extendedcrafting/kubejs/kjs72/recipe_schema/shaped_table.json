@@ -1,0 +1,56 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "pattern",
+            "type": {
+				"type": "list",
+				"component": "string"
+			},
+            "role": "other"
+        },
+        {
+            "name": "key",
+            "type": {
+				"type": "pattern",
+				"component": "ingredient"
+			},
+            "role": "input"
+        },
+        {
+            "name": "tier",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "functions": [
+                "tier"
+            ]
+        }
+    ],
+    "functions": {
+        "basicTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 1
+        },
+        "advancedTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 2
+        },
+        "eliteTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 3
+        },
+        "ultimateTableRequired": {
+            "type": "set",
+            "key": "tier",
+            "value": 4
+        }
+    }
+}

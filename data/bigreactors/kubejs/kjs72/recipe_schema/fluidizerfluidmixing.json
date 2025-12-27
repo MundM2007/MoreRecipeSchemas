@@ -1,0 +1,19 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "fluid_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient1",
+            "type": "fluid_stack",
+            "role": "input"
+        },
+        {
+            "name": "ingredient2",
+            "type": "fluid_stack",
+            "role": "input"
+        }
+    ]
+}

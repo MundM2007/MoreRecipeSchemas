@@ -1,0 +1,36 @@
+{
+    "keys": [
+        {
+            "name": "mobs",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "com.hollingsworth.arsnouveau.common.crafting.recipes.SummonRitualRecipe$WeightedMobType"
+                }
+            },
+            "role": "output"
+        },
+        {
+            "name": "mobSource",
+            "type": "string",
+            "role": "input"
+        },
+        {
+            "name": "augment",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "count",
+            "type": "int",
+            "role": "other",
+            "optional": 1,
+            "always_write": true,
+            "function_names": [
+                "mobCount",
+                "count"
+            ]
+        }
+    ]
+}

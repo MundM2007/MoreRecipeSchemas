@@ -1,0 +1,30 @@
+{
+    "keys": [
+        {
+            "name": "loot_table",
+            "type": "id",
+            "role": "output"
+        },
+        {
+            "name": "entity",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:entity_type"
+            },
+            "role": "input"
+        },
+        {
+            "name": "loot_conditions",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.neoforged.neoforge.common.loot.IGlobalLootModifier",
+                "field": "LOOT_CONDITION_CODEC"
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "lootConditions"
+            ]
+        }
+    ]
+}

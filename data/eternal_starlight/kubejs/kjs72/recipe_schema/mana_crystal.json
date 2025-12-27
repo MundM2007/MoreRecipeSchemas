@@ -1,0 +1,30 @@
+{
+    "keys": [
+        {
+            "name": "crystal",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "input"
+        },
+        {
+            "name": "mana_type",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "cn.leolezury.eternalstarlight.common.spell.ManaType"
+            },
+            "role": "input"
+        },
+        {
+            "name": "category",
+            "type": "crafting_book_category",
+            "role": "other",
+            "optional": "misc",
+            "always_write": true,
+            "function_names": [
+                "category"
+            ]
+        }
+    ]
+}

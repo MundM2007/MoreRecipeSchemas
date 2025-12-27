@@ -1,0 +1,36 @@
+{
+    "keys": [
+        {
+            "name": "result_cell",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "output"
+        },
+        {
+            "name": "result_component",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input_cell",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "input"
+        },
+        {
+            "name": "input_component",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "input"
+        }
+    ]
+}

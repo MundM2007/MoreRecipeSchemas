@@ -1,0 +1,50 @@
+{
+    "parent": "create:base/processing_with_time",
+    "keys": [
+        {
+            "name": "min_size",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "function_names": [
+                "minSize"
+            ]
+        },
+        {
+            "name": "heat_level",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "function_names": [
+                "heatLevel"
+            ]
+        },
+        {
+            "name": "machines",
+            "type": {
+                "type": "list",
+                "component": "optional_string"
+            },
+            "role": "other",
+            "optional": [],
+            "function_names": [
+                "machines"
+            ]
+        },
+        {
+            "name": "allowed_vat_types",
+            "type": {
+                "type": "list",
+                "component": "optional_string"
+            },
+            "role": "other",
+            "optional": ["tfmg:steel_vat", "tfmg:cast_iron_vat", "tfmg:firebrick_lined_vat"],
+            "function_names": [
+                "machines"
+            ]
+        }
+    ],
+    "merge": {
+        "keys": true
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "keys": [
+        {
+            "name": "result_fluid",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:fluid"
+            },
+            "role": "output"
+        },
+        {
+            "name": "result_color",
+            "type": "int",
+            "role": "output"
+        },
+        {
+            "name": "base_fluid",
+            "type": "fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "catalyst",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "thedarkcolour.exdeorum.recipe.BlockPredicate"
+            },
+            "role": "input"
+        },
+        {
+            "name": "byproducts",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "custom_object",
+                    "keys": [
+                        {
+                            "name": "value",
+                            "component": "block"
+                        },
+                        {
+                            "name": "weight",
+                            "component": "int"
+                        }
+                    ]
+                }
+            },
+            "role": "output",
+            "optional": [],
+            "functions": [
+                "byproducts"
+            ]
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other",
+            "optional": 1200,
+            "always_write": true,
+            "functions": [
+                "duration",
+                "time",
+                "ticks"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "gain_mB",
+            "type": "int",
+            "role": "other",
+            "optional": 1000,
+            "always_write": true,
+            "function_names": [
+                "mBGain",
+                "gain"
+            ]
+        },
+        {
+            "name": "hasResultStack",
+            "type": "boolean",
+            "role": "other",
+            "optional": true,
+            "always_write": true,
+            "excluded": true
+        }
+    ],
+    "functions": {
+        "withoutResultStack": {
+            "type": "set",
+            "key": "hasResultStack",
+            "value": false
+        }
+    }
+}

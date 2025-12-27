@@ -1,0 +1,33 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "com.hollingsworth.arsnouveau.common.crafting.recipes.CrushRecipe$CrushOutput"
+                }
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "skip_block_place",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "functions": {
+        "skipBlockPlace": {
+            "type": "set",
+            "key": "skip_block_place",
+            "value": true
+        }
+    }
+}

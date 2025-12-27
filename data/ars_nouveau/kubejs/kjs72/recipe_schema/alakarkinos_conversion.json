@@ -1,0 +1,31 @@
+{
+    "keys": [
+        {
+            "name": "table",
+            "type": "loot_table_resource_key",
+            "role": "output"
+        },
+        {
+            "name": "weight",
+            "type": "int",
+            "role": "other"
+        },
+        {
+            "name": "input",
+            "type": "block",
+            "role": "input"
+        },
+        {
+            "name": "drops",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "com.hollingsworth.arsnouveau.api.registry.AlakarkinosConversionRegistry$LootDrops"
+            },
+            "role": "output",
+            "optional": null,
+            "function_names": [
+                "drops"
+            ]
+        }
+    ]
+}

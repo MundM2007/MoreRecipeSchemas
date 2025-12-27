@@ -1,0 +1,58 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": {
+                "type": "either",
+                "left": {
+                    "type": "kubejstweaks:codec",
+                    "class": "me.desht.pneumaticcraft.api.crafting.ingredient.FluidContainerIngredient"
+                },
+                "right": "ingredient"
+            },
+            "role": "input"
+        },
+        {
+            "name": "temperature",
+            "type": {
+                "type": "int",
+                "min": 0
+            },
+            "role": "other",
+            "optional": 273,
+            "always_write": true,
+            "function_names": [
+                "temperature"
+            ]
+        },
+        {
+            "name": "bonusMultiplier",
+            "type": {
+                "type": "float",
+                "min": 0.0
+            },
+            "role": "other",
+            "optional": 0.0,
+            "function_names": [
+                "bonusMultiplier"
+            ]
+        },
+        {
+            "name": "bonusLimit",
+            "type": {
+                "type": "float",
+                "min": 0.0
+            },
+            "role": "other",
+            "optional": 0.0,
+            "function_names": [
+                "bonusLimit"
+            ]
+        }
+    ]
+}

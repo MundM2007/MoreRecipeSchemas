@@ -1,0 +1,42 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "appeng.recipes.handlers.InscriberRecipe$Ingredients"
+            },
+            "role": "input"
+        },
+        {
+            "name": "mode",
+            "type": {
+                "type": "enum",
+                "enum": "appeng.recipes.handlers.InscriberProcessType"
+            },
+            "role": "other",
+            "optional": "inscribe",
+            "function_names": [
+                "mode"
+            ],
+            "always_write": true
+        }
+    ],
+    "functions": {
+        "press": {
+            "type": "set",
+            "key": "mode",
+            "value": "press"
+        },
+        "inscribe": {
+            "type": "set",
+            "key": "mode",
+            "value": "inscribe"
+        }
+    }
+}

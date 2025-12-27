@@ -1,0 +1,37 @@
+{
+    "keys": [
+        {
+            "name": "enchantment",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:enchantment"
+            },
+            "role": "output"
+        },
+        {
+            "name": "pedestalItems",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "input",
+            "allow_empty": true
+        },
+        {
+            "name": "level",
+            "type": "int",
+            "role": "other"
+        },
+        {
+            "name": "sourceCost",
+            "type": "int",
+            "role": "other",
+            "optional": 1000,
+            "always_write": true,
+            "function_names": [
+                "source",
+                "sourceCost"
+            ]
+        }
+    ]
+}

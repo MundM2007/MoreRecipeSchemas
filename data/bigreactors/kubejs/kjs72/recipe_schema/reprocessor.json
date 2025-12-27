@@ -1,0 +1,31 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "waste",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "ingredient",
+                        "component": "ingredient"
+                    },
+                    {
+                        "name": "count",
+                        "component": "int"
+                    }
+                ]
+            },
+            "role": "input"
+        },
+        {
+            "name": "fluid",
+            "type": "fluid_stack",
+            "role": "input"
+        }
+    ]
+}

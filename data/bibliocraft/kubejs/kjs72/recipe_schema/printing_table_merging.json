@@ -1,0 +1,38 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "component_mergers",
+            "type": {
+                "type": "map",
+                "key": {
+                    "type": "registry_element",
+                    "registry": "minecraft:data_component_type"
+                },
+                "component": {
+                    "type": "map",
+                    "key": "string",
+                    "component": {
+                        "type": "enum",
+                        "enum": "com.github.minecraftschurlimods.bibliocraft.content.printingtable.PrintingTableMergingRecipe$MergeMethod"
+                    }
+                }
+            },
+            "role": "other"
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "pedestalItems",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "input",
+            "allow_empty": true
+        },
+        {
+            "name": "sourceCost",
+            "type": "int",
+            "role": "other",
+            "optional": 1000,
+            "always_write": true,
+            "function_names": [
+                "source",
+                "sourceCost"
+            ]
+        }
+    ]
+}

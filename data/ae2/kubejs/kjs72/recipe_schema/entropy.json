@@ -1,0 +1,45 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "appeng.recipes.entropy.EntropyRecipe$Output"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "appeng.recipes.entropy.EntropyRecipe$Input"
+            },
+            "role": "input"
+        },
+        {
+            "name": "mode",
+            "type": {
+                "type": "enum",
+                "enum": "appeng.recipes.entropy.EntropyMode"
+            },
+            "role": "other",
+            "optional": "heat",
+            "always_write": true,
+            "function_names": [
+                "mode"
+            ]
+        }
+    ],
+    "functions": {
+        "cool": {
+            "type": "set",
+            "key": "mode",
+            "value": "cool"
+        },
+        "heat": {
+            "type": "set",
+            "key": "mode",
+            "value": "heat"
+        }
+    }
+}

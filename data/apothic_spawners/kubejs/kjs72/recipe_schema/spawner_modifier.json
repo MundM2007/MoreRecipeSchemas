@@ -1,0 +1,42 @@
+{
+    "keys": [
+        {
+            "name": "stat_changes",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "dev.shadowsoffire.apothic_spawners.modifiers.StatModifier"
+                }
+            },
+            "role": "other"
+        },
+        {
+            "name": "mainhand",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "offhand",
+            "type": "ingredient",
+            "role": "input",
+            "optional": null,
+            "function_names": [
+                "offhand"
+            ]
+        },
+        {
+            "name": "consume_offhand",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "functions": {
+        "consumeOffhand": {
+            "type": "set",
+            "key": "consume_offhand",
+            "value": true
+        }
+    }
+}

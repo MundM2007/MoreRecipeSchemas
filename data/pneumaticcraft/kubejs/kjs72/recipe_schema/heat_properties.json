@@ -1,0 +1,76 @@
+{
+    "keys": [
+        {
+            "name": "block",
+            "type": "block",
+            "role": "input"
+        },
+        {
+            "name": "transforms",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "me.desht.pneumaticcraft.api.crafting.recipe.HeatPropertiesRecipe$Transforms"
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "transforms"
+            ]
+        },
+        {
+            "name": "heatCapacity",
+            "type": {
+                "type": "int",
+                "min": 0
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "heatCapacity"
+            ]
+        },
+        {
+            "name": "temperature",
+            "type": {
+                "type": "int",
+                "min": 0
+            },
+            "role": "other",
+            "optional": 273,
+            "function_names": [
+                "temperature"
+            ]
+        },
+        {
+            "name": "thermalResistance",
+            "type": "double",
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "thermalResistance"
+            ]
+        },
+        {
+            "name": "predicates",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "me.desht.pneumaticcraft.common.recipes.other.HeatPropertiesRecipeImpl$Serializer",
+                "field": "PREDICATES_CODEC"
+            },
+            "role": "other",
+            "optional": {},
+            "function_names": [
+                "predicates"
+            ]
+        },
+        {
+            "name": "description",
+            "type": "optional_string",
+            "role": "other",
+            "optional": "",
+            "function_names": [
+                "description"
+            ]
+        }
+    ]
+}

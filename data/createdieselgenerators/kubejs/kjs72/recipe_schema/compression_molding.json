@@ -1,0 +1,18 @@
+{
+    "parent": "create:base/processing",
+    "keys": [
+        {
+            "name": "mold",
+            "type": "id",
+            "role": "other"
+        }
+    ],
+    "merge": {
+        "keys": true
+    },
+    "constructors": [
+        {
+            "keys": ["results", "ingredients", "mold"]
+        }
+    ]
+}

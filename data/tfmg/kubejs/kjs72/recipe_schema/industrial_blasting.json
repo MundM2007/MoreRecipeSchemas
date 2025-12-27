@@ -1,0 +1,29 @@
+{
+    "parent": "create:base/processing_with_time",
+    "keys": [
+        {
+            "name": "hot_air_usage",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "function_names": [
+                "hotAirUsage",
+                "air"
+            ]
+        }
+    ],
+    "merge": {
+        "keys": true 
+    },
+    "constructors": [
+        {
+            "keys": ["results", "ingredients"]
+        },
+        {
+            "keys": ["results", "ingredients", "processing_time"]
+        },
+        {
+            "keys": ["results", "ingredients", "processing_time", "hot_air_usage"]
+        }
+    ]
+}

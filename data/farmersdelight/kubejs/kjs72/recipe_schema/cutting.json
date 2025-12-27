@@ -1,0 +1,52 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "vectorwing.farmersdelight.common.crafting.ingredient.ChanceResult"
+                },
+                "max": 4
+            },
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "list",
+                "component": "ingredient",
+                "max": 1
+            },
+            "role": "input"
+        },
+        {
+            "name": "tool",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "sound",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.minecraft.sounds.SoundEvent",
+                "field": "DIRECT_CODEC"
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "sound"
+            ]
+        },
+        {
+            "name": "group",
+            "type": "optional_string",
+            "role": "other",
+            "optional": "",
+            "function_names": [
+                "group"
+            ]
+        }
+    ]
+}

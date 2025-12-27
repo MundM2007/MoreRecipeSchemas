@@ -1,0 +1,40 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "pattern",
+            "type": {
+				"type": "list",
+				"component": "string"
+			},
+            "role": "other"
+        },
+        {
+            "name": "key",
+            "type": {
+				"type": "pattern",
+				"component": "ingredient"
+			},
+            "role": "input"
+        },
+        {
+            "name": "crafting_time",
+            "type": "int",
+            "role": "other",
+            "optional": 60,
+            "functions": [
+                "craftingTime",
+                "time"
+            ]
+        }
+    ],
+    "constructors": [
+        {
+            "keys": ["result", "pattern", "key"]
+        }
+    ]
+}

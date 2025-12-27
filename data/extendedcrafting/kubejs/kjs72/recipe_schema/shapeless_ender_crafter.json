@@ -1,0 +1,27 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "other"
+        },
+        {
+            "name": "crafting_time",
+            "type": "int",
+            "role": "other",
+            "optional": 60,
+            "functions": [
+                "craftingTime",
+                "time"
+            ]
+        }
+    ]
+}

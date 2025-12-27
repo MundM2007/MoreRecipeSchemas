@@ -1,0 +1,67 @@
+{
+    "keys": [
+        {
+            "name": "output_item",
+            "type": {
+                "type": "either",
+                "left": "item_stack",
+                "right": "ingredient"
+            },
+            "role": "output"
+        },
+        {
+            "name": "output_weather",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "org.cyclops.evilcraft.core.weather.WeatherType"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input_item",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "input_weather",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "org.cyclops.evilcraft.core.weather.WeatherType"
+            },
+            "role": "input"
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "function_names": [
+                "duration",
+                "time",
+                "ticks"
+            ]
+        },
+        {
+            "name": "cooldown_time",
+            "type": "int",
+            "role": "other",
+            "optional": 24000,
+            "function_names": [
+                "cooldownTime",
+                "cooldownDuration",
+                "cooldown",
+                "cooldownTicks"
+            ]
+        },
+        {
+            "name": "processing_speed",
+            "type": "float",
+            "role": "other",
+            "optional": 1.0,
+            "function_names": [
+                "processingSpeed",
+                "speed"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "pedestalItems",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "input",
+            "allow_empty": true
+        },
+        {
+            "name": "source",
+            "type": "int",
+            "role": "other",
+            "optional": 1000,
+            "always_write": true,
+            "function_names": [
+                "sourceCost"
+            ]
+        }
+    ]
+}

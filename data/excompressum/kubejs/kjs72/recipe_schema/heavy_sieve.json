@@ -1,0 +1,48 @@
+{
+    "keys": [
+        {
+            "name": "lootTable",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.minecraft.world.level.storage.loot.LootTable",
+                "field": "DIRECT_CODEC"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "meshes",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "enum",
+                    "enum": "net.blay09.mods.excompressum.api.sievemesh.CommonMeshType"
+                }
+            },
+            "role": "input"
+        },
+        {
+            "name": "waterlogged",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "always_write": true
+        }
+    ],
+    "functions": {
+        "waterlogged": {
+            "type": "set",
+            "key": "waterlogged",
+            "value": true
+        },
+        "water": {
+            "type": "set",
+            "key": "waterlogged",
+            "value": true
+        }
+    }
+}

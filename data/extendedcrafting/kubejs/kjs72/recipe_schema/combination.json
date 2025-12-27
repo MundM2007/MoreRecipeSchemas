@@ -1,0 +1,43 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "input"
+        },
+        {
+            "name": "power_cost",
+            "type": "int",
+            "role": "other",
+            "optional": 400000,
+            "always_write": true,
+            "functions": [
+                "powerCost",
+                "power"
+            ]
+        },
+        {
+            "name": "power_rate",
+            "type": "int",
+            "role": "other",
+            "optional": 500,
+            "functions": [
+                "powerRate",
+                "rate"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "input"
+        },
+        {
+            "name": "duration",
+            "type": "int",
+            "role": "other"
+        },
+        {
+            "name": "experience_cost",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.minecraft.world.level.storage.loot.providers.number.NumberProviders"
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "experienceCost",
+                "cost"
+            ]
+        }
+    ]
+}

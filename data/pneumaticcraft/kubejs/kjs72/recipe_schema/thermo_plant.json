@@ -1,0 +1,118 @@
+{
+    "keys": [
+        {
+            "name": "outputs",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "fluid_output",
+                        "component": "fluid_stack",
+                        "optional": true
+                    },
+                    {
+                        "name": "item_output",
+                        "component": "item_stack",
+                        "optional": true
+                    }
+                ]
+            },
+            "role": "output"
+        },
+        {
+            "name": "inputs",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "fluid",
+                        "component": "flat_sized_fluid_ingredient",
+                        "optional": true
+                    },
+                    {
+                        "name": "item",
+                        "component": "ingredient",
+                        "optional": true
+                    }
+                ]
+            },
+            "role": "input"
+        },
+        {
+            "name": "temperature",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "min",
+                        "component": {
+                            "type": "int",
+                            "min": 0
+                        }
+                    },
+                    {
+                        "name": "max",
+                        "component": {
+                            "type": "int"
+                        }
+                    }
+                ]
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "temperature"
+            ]
+        },
+        {
+            "name": "pressure",
+            "type": {
+                "type": "float",
+                "min": -1.0,
+                "max": 10.0
+            },
+            "role": "other",
+            "optional": 0.0,
+            "function_names": [
+                "pressure"
+            ]
+        },
+        {
+            "name": "speed",
+            "type": {
+                "type": "float",
+                "min": 0.0
+            },
+            "role": "other",
+            "optional": 1.0,
+            "function_names": [
+                "speed"
+            ]
+        },
+        {
+            "name": "air_use_multiplier",
+            "type": {
+                "type": "float",
+                "min": 0.0
+            },
+            "role": "other",
+            "optional": 1.0,
+            "function_names": [
+                "airUseMultiplier"
+            ]
+        },
+        {
+            "name": "exothermic",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "functions": {
+        "exothermic": {
+            "type": "set",
+            "key": "exothermic",
+            "value": true
+        }
+    }
+}

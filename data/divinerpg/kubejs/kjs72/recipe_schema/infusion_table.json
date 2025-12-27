@@ -1,0 +1,19 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "item_stack",
+            "role": "input"
+        },
+        {
+            "name": "template",
+            "type": "ingredient",
+            "role": "input"
+        }
+    ]
+}

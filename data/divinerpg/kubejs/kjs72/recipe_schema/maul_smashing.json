@@ -1,0 +1,23 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "required_base_block",
+            "type": "hashed_block_tag",
+            "role": "input",
+            "optional": null,
+            "function_names": [
+                "requiredBaseBlock"
+            ]
+        }
+    ]
+}

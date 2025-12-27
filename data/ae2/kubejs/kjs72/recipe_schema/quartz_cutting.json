@@ -1,0 +1,18 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type":{
+                "type": "list",
+                "component": "ingredient",
+                "max": 9
+            },
+            "role": "input"
+        }
+    ]
+}

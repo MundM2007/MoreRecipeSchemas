@@ -1,0 +1,31 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": {
+                "type": "list",
+                "component": "item_stack"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "flat_sized_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "loss_rate",
+            "type": {
+                "type": "int",
+                "min": 0,
+                "max": 99
+            },
+            "role": "other",
+            "optional": 50,
+            "always_write": true,
+            "function_names": [
+                "lossRate"
+            ]
+        }
+    ]
+}

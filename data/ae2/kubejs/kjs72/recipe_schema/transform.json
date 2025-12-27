@@ -1,0 +1,29 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "ingredients",
+            "type": {
+                "type": "list",
+                "component": "ingredient"
+            },
+            "role": "input"
+        },
+        {
+            "name": "circumstance",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "appeng.recipes.transform.TransformCircumstance"
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "circumstance"
+            ]
+        }
+    ]
+}

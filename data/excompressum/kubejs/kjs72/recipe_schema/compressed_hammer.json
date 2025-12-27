@@ -1,0 +1,18 @@
+{
+    "keys": [
+        {
+            "name": "lootTable",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.minecraft.world.level.storage.loot.LootTable",
+                "field": "DIRECT_CODEC"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "keys": [
+        {
+            "name": "item",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "input"
+        },
+        {
+            "name": "id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "costPerDamage",
+            "type": "int",
+            "role": "other",
+            "optional": 10,
+            "function_names": [
+                "costPerDamage"
+            ]
+        }
+    ]
+}

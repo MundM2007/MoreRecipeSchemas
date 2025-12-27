@@ -1,0 +1,20 @@
+{
+    "keys": [
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "outputs",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "dev.shadowsoffire.apotheosis.affix.salvaging.SalvagingRecipe$OutputData"
+                }
+            },
+            "role": "output"
+        }
+    ]
+}

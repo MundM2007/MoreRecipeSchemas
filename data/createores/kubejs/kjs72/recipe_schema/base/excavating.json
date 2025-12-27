@@ -1,0 +1,60 @@
+{
+    "keys": [
+        {
+            "name": "veinId",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "drill",
+            "type": "ingredient",
+            "role": "input",
+            "optional": null,
+            "function_names": [
+                "drill",
+                "itemInput"
+            ]
+        },
+        {
+            "name": "fluid",
+            "type": "fluid_ingredient",
+            "role": "input",
+            "optional": null,
+            "function_names": [
+                "fluid",
+                "fluidInput"
+            ]
+        },
+        {
+            "name": "priority",
+            "type": "int",
+            "role": "other",
+            "optional": 0,
+            "always_write": true,
+            "function_names": [
+                "priority"
+            ]
+        },
+        {
+            "name": "ticks",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "ticks",
+                "time"
+            ]
+        },
+        {
+            "name": "stress",
+            "type": "int",
+            "role": "other",
+            "optional": 256,
+            "always_write": true,
+            "function_names": [
+                "stress"
+            ]
+        }
+    ]
+}

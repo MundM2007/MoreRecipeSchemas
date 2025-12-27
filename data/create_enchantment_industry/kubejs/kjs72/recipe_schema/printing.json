@@ -1,0 +1,22 @@
+{
+    "parent": "create:base/processing",
+    "keys": [
+        {
+            "name": "sound",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "plus.dragons.createenchantmentindustry.common.fluids.printer.PrintingRecipeParams",
+                "field": "SOUND_CODEC"
+            },
+            "role": "other"
+        }
+    ],
+    "merge": {
+        "keys": true
+    },
+    "constructors": [
+        {
+            "keys": ["results", "ingredients", "sound"]
+        }
+    ]
+}

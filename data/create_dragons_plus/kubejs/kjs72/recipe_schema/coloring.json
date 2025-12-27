@@ -1,0 +1,21 @@
+{
+    "parent": "create:base/processing",
+    "keys": [
+        {
+            "name": "color",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "net.minecraft.world.item.DyeColor"
+            },
+            "role": "other"
+        }
+    ],
+    "merge": {
+        "keys": true
+    },
+    "constructors": [
+        {
+            "keys": ["results", "ingredients", "color"]
+        }
+    ]
+}

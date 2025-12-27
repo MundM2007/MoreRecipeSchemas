@@ -1,0 +1,48 @@
+{
+    "keys": [
+        {
+            "name": "rarity",
+            "type": "string",
+            "role": "other"
+        },
+        {
+            "name": "material_cost",
+            "type": {
+                "type": "int",
+                "min": 0,
+                "max": 99
+            },
+            "role": "other"
+        },
+        {
+            "name": "sigil_cost",
+            "type": {
+                "type": "int",
+                "min": 0,
+                "max": 99
+            },
+            "role": "other"
+        },
+        {
+            "name": "level_cost",
+            "type": {
+                "type": "int",
+                "min": 0,
+                "max": 65536
+            },
+            "role": "other"
+        },
+        {
+            "name": "tables",
+            "type": {
+                "type": "either",
+                "left": "block",
+                "right": {
+                    "type": "list",
+                    "component": "block"
+                }
+            },
+            "role": "other"
+        }
+    ]
+}

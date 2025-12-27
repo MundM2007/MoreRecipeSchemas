@@ -1,0 +1,39 @@
+{
+    "parent": "create:base/processing",
+    "keys": [
+        {
+            "name": "energy",
+            "type": "int",
+            "role": "other",
+            "optional": 4000,
+            "always_write": true,
+            "function_names": [
+                "energy"
+            ]
+        },
+        {
+            "name": "max_charge_rate",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "maxChargeRate"
+            ]
+        }
+    ],
+    "merge": {
+        "keys": true
+    },
+    "constructors": [
+        {
+            "keys": ["results", "ingredients"]
+        },
+        {
+            "keys": ["results", "ingredients", "energy"]
+        },
+        {
+            "keys": ["results", "ingredients", "energy", "max_charge_rate"]
+        }
+    ]
+}

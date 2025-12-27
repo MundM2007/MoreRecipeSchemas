@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "volume",
+            "type": "int",
+            "role": "output"
+        },
+        {
+            "name": "ingredient",
+            "type": "ingredient",
+            "role": "input"
+        }
+    ]
+}

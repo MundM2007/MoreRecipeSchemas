@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "highlight",
+            "type": "block_tag",
+            "role": "output"
+        },
+        {
+            "name": "augment",
+            "type": "item_tag",
+            "role": "input"
+        }
+    ]
+}

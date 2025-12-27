@@ -1,0 +1,28 @@
+{
+    "parent": "exdeorum:base/probability_recipe",
+    "keys": [
+        {
+            "name": "mesh",
+            "type": "ingredient",
+            "role": "other"
+        },
+        {
+            "name": "by_hand_only",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "functions": {
+        "byHandOnly": {
+            "type": "set",
+            "key": "by_hand_only",
+            "value": true
+        },
+        "manualOnly": {
+            "type": "set",
+            "key": "by_hand_only",
+            "value": true
+        }
+    }
+}

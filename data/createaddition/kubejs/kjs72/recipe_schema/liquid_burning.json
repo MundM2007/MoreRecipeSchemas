@@ -1,0 +1,43 @@
+{
+    "parent": "create:base/processing",
+    "keys": [
+        {
+            "name": "burn_time",
+            "type": "int",
+            "role": "other",
+            "optional": 200,
+            "always_write": true,
+            "function_names": [
+                "burnTime"
+            ]
+        },
+        {
+            "name": "superheated",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        }
+    ],
+    "functions": {
+        "superheated": {
+            "type": "set",
+            "key": "superheated",
+            "value": true
+        }
+    },
+    "merge": {
+        "keys": true,
+        "functions": true
+    },
+    "constructors": [
+        {
+            "keys": ["results", "ingredients"]
+        },
+        {
+            "keys": ["results", "ingredients", "burn_time"]
+        },
+        {
+            "keys": ["results", "ingredients", "burn_time", "superheated"]
+        }
+    ]
+}

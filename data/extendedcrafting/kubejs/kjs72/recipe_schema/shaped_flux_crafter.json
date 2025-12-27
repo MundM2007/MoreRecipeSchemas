@@ -1,0 +1,46 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "pattern",
+            "type": {
+				"type": "list",
+				"component": "string"
+			},
+            "role": "other"
+        },
+        {
+            "name": "key",
+            "type": {
+				"type": "pattern",
+				"component": "ingredient"
+			},
+            "role": "input"
+        },
+        {
+            "name": "power_required",
+            "type": "int",
+            "role": "other",
+            "optional": 100000,
+            "always_write": true,
+            "functions": [
+                "power",
+                "powerRequired"
+            ]
+        },
+        {
+            "name": "power_rate",
+            "type": "int",
+            "role": "other",
+            "optional": 400,
+            "functions": [
+                "powerRate",
+                "rate"
+            ]
+        }
+    ]
+}

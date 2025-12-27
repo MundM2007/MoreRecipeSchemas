@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "flat_sized_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "program",
+            "type": {
+                "type": "enum",
+                "enum": "me.desht.pneumaticcraft.api.crafting.recipe.AssemblyRecipe$AssemblyProgramType"
+            },
+            "role": "other",
+            "optional": "drill",
+            "always_write": true
+        }
+    ]
+}

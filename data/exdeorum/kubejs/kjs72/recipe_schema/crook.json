@@ -1,0 +1,28 @@
+{
+    "keys": [
+        {
+            "name": "result",
+            "type": "item_stack",
+            "role": "output"
+        },
+        {
+            "name": "block_predicate",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "thedarkcolour.exdeorum.recipe.BlockPredicate"
+            },
+            "role": "input"
+        },
+        {
+            "name": "chance",
+            "type": "float",
+            "role": "output",
+            "optional": 1.0,
+            "always_write": true,
+            "functions": [
+                "outputChance",
+                "chance"
+            ]
+        }
+    ]
+}

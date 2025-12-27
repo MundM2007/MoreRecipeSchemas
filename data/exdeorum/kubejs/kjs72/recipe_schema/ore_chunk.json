@@ -1,0 +1,14 @@
+{
+    "keys": [
+        {
+            "name": "ore",
+            "type": "item_tag",
+            "role": "output"
+        },
+        {
+            "name": "ore_chunk",
+            "type": "ingredient",
+            "role": "input"
+        }
+    ]
+}

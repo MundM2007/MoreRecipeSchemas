@@ -1,0 +1,77 @@
+{
+    "keys": [
+        {
+            "name": "results",
+            "type": {
+				"type": "list",
+				"component": "create:processing_output"
+			},
+            "role": "output"
+
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "mesh",
+            "type": "item_stack",
+            "role": "other"
+        },
+        {
+            "name": "waterlogged",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        },
+        {
+            "name": "processing_time",
+            "type": "non_negative_int",
+            "role": "other",
+            "optional": 0,
+            "function_names": [
+                "time",
+                "processingTime"
+            ]
+        },
+        {
+            "name": "advancedSifter",
+            "type": "boolean",
+            "role": "other",
+            "optional": false
+        },
+        {
+            "name": "requirements",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "com.oierbravo.mechanicals.foundation.recipe.IRecipeRequirement"
+                }
+            },
+            "role": "other",
+            "optional": null,
+            "functionNames": [
+                "requirements"
+            ]
+        }
+    ],
+    "functions": {
+        "advancedSifter": {
+            "type": "set",
+            "key": "advancedSifter",
+            "value": true
+        },
+        "advanced": {
+            "type": "set",
+            "key": "advancedSifter",
+            "value": true
+        },
+        "waterlogged": {
+            "type": "set",
+            "key": "waterlogged",
+            "value": true
+        }
+    }
+}

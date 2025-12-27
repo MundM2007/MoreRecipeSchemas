@@ -1,0 +1,24 @@
+{
+    "keys": [
+        {
+            "name": "source",
+            "type": "id",
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "ingredient",
+            "role": "input"
+        },
+        {
+            "name": "rolls",
+            "type": "int",
+            "role": "other",
+            "optional": -1,
+            "always_write": true,
+            "function_names": [
+                "rolls"
+            ]
+        }
+    ]
+}

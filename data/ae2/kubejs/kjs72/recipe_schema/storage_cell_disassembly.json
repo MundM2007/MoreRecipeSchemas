@@ -1,0 +1,20 @@
+{
+    "keys": [
+        {
+            "name": "cell_disassembly_items",
+            "type": {
+                "type": "list",
+                "component": "item_stack"
+            },
+            "role": "output"
+        },
+        {
+            "name": "cell",
+            "type": {
+                "type": "registry_element",
+                "registry": "minecraft:item"
+            },
+            "role": "input"
+        }
+    ]
+}

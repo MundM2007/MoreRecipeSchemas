@@ -1,0 +1,107 @@
+{
+    "keys": [
+        {
+            "name": "output",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "me.desht.pneumaticcraft.api.crafting.AmadronTradeResource"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "me.desht.pneumaticcraft.api.crafting.AmadronTradeResource"
+            },
+            "role": "input"
+        },
+        {
+            "name": "offer_id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "level",
+            "type": {
+                "type": "int",
+                "min": 0,
+                "max": 5
+            },
+            "role": "other",
+            "optional": 1,
+            "function_names": [
+                "level"
+            ]
+        },
+        {
+            "name": "maxStock",
+            "type": "int",
+            "role": "other",
+            "optional": -1,
+            "function_names": [
+                "maxStock"
+            ]
+        },
+        {
+            "name": "inStock",
+            "type": "int",
+            "role": "other",
+            "optional": -1,
+            "function_names": [
+                "inStock"
+            ]
+        },
+        {
+            "name": "whitelist",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "me.desht.pneumaticcraft.common.util.playerfilter.PlayerFilter"
+            },
+            "role": "other",
+            "optional": {"op": "yes", "matchers": []},
+            "function_names": [
+                "whitelist"
+            ]
+        },
+        {
+            "name": "blacklist",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "me.desht.pneumaticcraft.common.util.playerfilter.PlayerFilter"
+            },
+            "role": "other",
+            "optional": {"op": "no", "matchers": []},
+            "function_names": [
+                "blacklist"
+            ]
+        },
+        {
+            "name": "static",
+            "type": "boolean",
+            "role": "other",
+            "optional": true
+        },
+        {
+            "name": "villager_trade",
+            "type": "boolean",
+            "role": "other",
+            "optional": false,
+            "function_names": [
+                "villagerTrade"
+            ]
+        }
+    ],
+    "functions": {
+        "dynamic": {
+            "type": "set",
+            "key": "static",
+            "value": false
+        },
+        "villager_trade": {
+            "type": "set",
+            "key": "villager_trade",
+            "value": true
+        }
+    }
+}

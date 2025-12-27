@@ -1,0 +1,45 @@
+{
+    "keys": [
+        {
+            "name": "outputs",
+            "type": {
+                "type": "list",
+                "min": 2,
+                "max": 4,
+                "component": "fluid_stack"
+            },
+            "role": "output"
+        },
+        {
+            "name": "input",
+            "type": "flat_sized_fluid_ingredient",
+            "role": "input"
+        },
+        {
+            "name": "temperature",
+            "type": {
+                "type": "custom_object",
+                "keys": [
+                    {
+                        "name": "min",
+                        "component": {
+                            "type": "int",
+                            "min": 0
+                        }
+                    },
+                    {
+                        "name": "max",
+                        "component": {
+                            "type": "int"
+                        }
+                    }
+                ]
+            },
+            "role": "other",
+            "optional": null,
+            "function_names": [
+                "temperature"
+            ]
+        }
+    ]
+}

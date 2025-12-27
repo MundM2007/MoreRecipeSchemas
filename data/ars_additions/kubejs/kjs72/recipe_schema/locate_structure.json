@@ -1,0 +1,53 @@
+{
+    "keys": [
+        {
+            "name": "structure",
+            "type": {
+                "type": "kubejstweaks:codec",
+                "class": "com.github.jarva.arsadditions.common.util.codec.ResourceOrTag",
+                "field": "STRUCTURE_CODEC"
+            },
+            "role": "output"
+        },
+        {
+            "name": "augments",
+            "type": {
+                "type": "list",
+                "component": {
+                    "type": "kubejstweaks:codec",
+                    "class": "com.github.jarva.arsadditions.common.util.codec.ResourceOrTag",
+                    "field": "ITEM_CODEC"
+                }
+            },
+            "role": "input"
+        },
+        {
+            "name": "id",
+            "type": "id",
+            "role": "other"
+        },
+        {
+            "name": "radius",
+            "type": "int",
+            "role": "other",
+            "optional": 50,
+            "function_names": [
+                "radius",
+                "searchRadius"
+            ]
+        },
+        {
+            "name": "skip_known_structures",
+            "type": "boolean",
+            "role": "other",
+            "optional": true
+        }
+    ],
+    "functions": {
+        "locateKnownStructures": {
+            "type": "set",
+            "key": "skip_known_structures",
+            "value": false
+        }
+    }
+}
